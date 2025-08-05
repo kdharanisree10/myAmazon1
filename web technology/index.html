@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Amazon Clone</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header>
+    <div class="logo">My Amazon</div>
+    <nav>
+      <a href="#">Sign Up</a>
+      <a href="#">Cart</a>
+      <a href="#">My Orders</a>
+      <a href="#">Contact Us</a>
+    </nav>
+    <div class="search-bar">
+      <input type="text" id="searchInput" placeholder="Search products...">
+      <button onclick="searchProducts()">Search</button>
+    </div>
+  </header>
+
+  <main>
+    <h2>Featured Products</h2>
+    <div class="product-grid" id="productGrid">
+      <!-- Product 1 to 12 -->
+      <div class="product-card">
+        <img src="https://m.media-amazon.com/images/I/61llFDSswxL._AC_UL480_FMwebp_QL65_.jpg" alt="Women Tops">
+        <h3>women Tops</h3>
+        <p>Price:$25.99</p>
+      </div>
+      <div class="product-card">
+        <img src="https://m.media-amazon.com/images/I/71W-3hT-UtL._AC_UL480_FMwebp_QL65_.jpg" alt="Women workwears">
+        <h3>workwear</h3>
+        <p>Price:$19.99</p>
+      </div>
+      <div class="product-card">
+        <img src="https://m.media-amazon.com/images/I/711J1gA9deL._AC_UL480_FMwebp_QL65_.jpg" alt="watches">
+        <h3>watches</h3>
+        <p>Price:$12.50</p>
+      </div>
+      <div class="product-card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvzLsA0v8S4IVDSFqXnM3NxZsCXsav9ToQcw&s" alt="Makeup kit">
+        <h3>Makeup kit</h3>
+        <p>Price:$45.00</p>
+      </div>
+      <div class="product-card">
+        <img src="https://images-eu.ssl-images-amazon.com/images/G/31/img21/CEPC/Tablets/Hero/Associatess/2xx._SY608_CB804957162_.jpg" alt="Electronics">
+        <h3>Electronics</h3>
+        <p>Price:$29.99</p>
+      </div>
+      <div class="product-card">
+        <img src="https://m.media-amazon.com/images/G/31/img16/furniture/megamenu/SolidWood._V507978361_.jpg" alt="Furniture">
+        <h3>Furniture</h3>
+        <p>Price:$39.99</p>
+      </div>
+      <div class="product-card">
+        <img src="https://th.bing.com/th/id/R.142077dd35ea3ffdde7a96e38da9ecfc?rik=L6P9hbw93jno7w&riu=http%3a%2f%2fwww.bhphotovideo.com%2fimages%2fimages2500x2500%2fbeats_by_dr_dre_900_00183_01_studio_wireless_over_ear_headphone_1037578.jpg&ehk=Gvcvd4F3e5KImn%2bDtTXuzfLaCL5syVO0QX596b8x35M%3d&risl=&pid=ImgRaw&r=0" alt="Headphones">
+        <h3>Headphones</h3>
+        <p>Price:$59.99</p>
+      </div>
+      <div class="product-card">
+        <img src="https://tse2.mm.bing.net/th/id/OIP.vDxE_ncniIFkc2wOyCxZogHaE8?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Running Shoes">
+        <h3>Running Shoes</h3>
+        <p>Price:$34.99</p>
+      </div>
+      <div class="product-card">
+        <img src="https://th.bing.com/th/id/OIP.heEwWCaKrLWM35fuYh73XwHaKc?w=116&h=180&c=7&r=0&o=5&pid=1.7" alt="Smart Watch">
+        <h3>Smart Watch</h3>
+        <p>Price:$89.00</p>
+      </div>
+      <div class="product-card">
+        <img src="https://image.hm.com/assets/hm/46/7d/467d2b940bc641eb28bd870d79f73033f8fdcee5.jpg?imwidth=768" alt="Handbags">
+        <h3>Handbags</h3>
+        <p>Price:$29.99</p>
+      </div>
+      <div class="product-card">
+        <img src="https://fraguru.com/himg/o.oswyriCwCqH.jpg" alt="Perfume">
+        <h3>Perfume</h3>
+        <p>Price:$15.99</p>
+      </div>
+      <div class="product-card">
+         <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7YL9rMWkmPTAenjc9r2Qnv1NThoLhTK6Y5A&s" alt="Perfume">
+        <h3>Bluetooth Speaker</h3>
+        <p>Price:$22.00</p>
+      </div>
+      <div class="product-card">
+         <img src="https://honeywellconnection.com/in/wp-content/uploads/2024/09/White-Image-7.jpg" alt="Perfume">
+        <h3>Ear Phones</h3>
+        <p>Price:$22.00</p>
+      </div>
+      <div class="product-card">
+         <img src="https://www.soosi.co.in/cdn/shop/files/WhatsAppImage2024-06-14at7.17.54PM_1_580x.jpg?v=1718436132" alt="Perfume">
+        <h3>jewellery</h3>
+        <p>Price:$72.00</p>
+      </div>
+      <div class="product-card">
+         <img src="data:image/jpeg;base64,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" alt="Perfume">
+        <h3>College Bags</h3>
+        <p>Price:$27.00</p>
+      </div>
+      <div class="product-card">
+         <img src="https://kinclimg3.bluestone.com/f_jpg,c_scale,w_828,q_80,b_rgb:f0f0f0/giproduct/BIDG0319R180_YAA18DIG6XXXXXXXX_ABCD00-PICS-00001-1024-66194.png" alt="Perfume">
+        <h3>rings</h3>
+        <p>Price:$42.00</p>
+      </div>
+      <div class="product-card">
+         <img src="https://m.media-amazon.com/images/I/31swj4sydSL._UY1000_.jpg" alt="Perfume">
+        <h3>women stylish cream flat sandals</h3>
+        <p>Price:$12.00</p>
+      </div>
+      <div class="product-card">
+         <img src="https://th.bing.com/th/id/OIP.lTcqMGYOev2CC8IPwPZyhAHaE8?w=267&h=180&c=7&r=0&o=7&pid=1.7&rm=3" alt="mobile">
+        <h3>Mobile Phones</h3>
+        <p>Price:$45.00</p>
+      </div>
+      <div class="product-card">
+         <img src="https://rukminim2.flixcart.com/image/120/120/xif0q/bottle/l/l/a/2000-leakproof-unbreabale-bpa-free-travel-gym-big-water-bottle-original-imagvy3zeybfrnse.jpeg?q=80" alt="Water Bottles">
+        <h3>Water Botles</h3>
+        <p>Price:$8.00</p>
+      </div>
+      <div class="product-card">
+         <img src="https://rukminim2.flixcart.com/image/210/210/xif0q/collapsible-wardrobe/v/l/o/280-carbon-steel-750-1-6-4-firozi-wd-brodio-firozi-880-original-imahfhdescfrtgr2.jpeg?q=80" alt="Shoe Rack">
+        <h3>Shoe Rack</h3>
+        <p>Price:$12.00</p>
+      </div>
+      <div class="product-card">
+         <img src="https://rukminim2.flixcart.com/image/210/210/xif0q/sari/x/4/e/free-embos-lorofy-unstitched-original-imahyhjzkmyzyvtf.jpeg?q=80" alt="Sarees">
+        <h3>Womenss Sarees</h3>
+        <p>Price:$12.00</p>
+      </div>
+      <div class="product-card">
+         <img src="https://rukminim1.flixcart.com/image/210/210/xif0q/shopsy-ring/s/z/s/adjustable-2-srn-018-ring-set-devora-original-imagg32389dwbaff.jpeg?q=80" alt="Jewellary">
+        <h3>Jewellary</h3>
+        <p>Price:$12.00</p>
+      </div>
+
+      <div class="product-card">
+         <img src="https://rukminim1.flixcart.com/image/210/210/xif0q/t-shirt/f/6/y/l-64518810-try-this-original-imahcywfbnhcqrxg.jpeg?q=80" alt="TopWear">
+        <h3>Men TopWear</h3>
+        <p>Price:$12.00</p>
+      </div>
+      <div class="product-card">
+         <img src="https://rukminim1.flixcart.com/image/120/120/xif0q/shopsy-plant-sapling/b/m/r/perennial-yes-yes-platone-18-pack-of-1-brazilian-lucky-bamboo-original-imah52tnjpghjwpr.jpeg?q=80" alt="Plants">
+        <h3>Indoor Plants</h3>
+        <p>Price:$12.00</p>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 My Amazon Clone. All rights reserved.</p>
+  </footer>
+
+  <script>
+    function searchProducts() {
+      const input = document.getElementById('searchInput').value.toLowerCase();
+      const cards = document.querySelectorAll('.product-card');
+
+      cards.forEach(card => {
+        const title = card.querySelector('h3').textContent.toLowerCase();
+        if (title.includes(input)) {
+          card.style.display = 'block';
+        } else {
+          card.style.display = 'none';
+        }
+      });
+    }
+  </script>
+
+</body>
+</html> 
